@@ -1,0 +1,7 @@
+confluent-kafka==2.6.1
+minio==7.2.12
+rasterio==1.4.3
+numpy==2.2.2
+GDAL==3.10.1
+requests==2.32.3
+python-dotenv==1.0.1
